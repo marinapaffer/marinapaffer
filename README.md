@@ -34,7 +34,7 @@ outreach project.
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-ai-dark.svg"><img alt="SaaS and AI agents: project and service management with row-level tenant isolation and plan-based features, and MCP servers used by agents in n8n and Gemini. NestJS, Next.js, MCP, Oracle." src="./assets/card-ai-light.svg" width="49%"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-acolhe-dark.svg"><img alt="Acolhe.AL, community outreach project at IFAL and basis of my thesis: helps short-term shelters for people experiencing homelessness manage residents, intake and attendance. Laravel, React, Inertia.js, PostgreSQL." src="./assets/card-acolhe-light.svg" width="49%"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-mariscar-dark.svg"><img alt="Mariscar com Dignidade, community outreach project at IFAL: offline-first app for artisanal shellfish gathering data, an API built with privacy (LGPD) in mind and a researcher dashboard. Flutter, Django, Next.js, PostgreSQL." src="./assets/card-mariscar-light.svg" width="49%"></picture>
-<a href="https://github.com/marinamedeirosz/mapa-cc-mhn"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-mapa-cc-mhn-dark.svg"><img alt="mapa-cc-mhn: turns a crustacean (carcinological) collection spreadsheet into interactive maps, filters and statistics, with no programming required. React, Leaflet, TanStack Table, Vitest." src="./assets/project-mapa-cc-mhn-light.svg" width="98.5%"></picture></a>
+<a href="https://github.com/marinapaffer/mapa-cc-mhn"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-mapa-cc-mhn-dark.svg"><img alt="mapa-cc-mhn: turns a crustacean (carcinological) collection spreadsheet into interactive maps, filters and statistics, with no programming required. React, Leaflet, TanStack Table, Vitest." src="./assets/project-mapa-cc-mhn-light.svg" width="98.5%"></picture></a>
 </p>
 
 <details>
@@ -146,7 +146,7 @@ outreach project.
 <br><br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marinamedeirosz/marinamedeirosz/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/marinamedeirosz/marinamedeirosz/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/marinamedeirosz/marinamedeirosz/output/github-contribution-grid-snake.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marinapaffer/marinapaffer/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/marinapaffer/marinapaffer/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/marinapaffer/marinapaffer/output/github-contribution-grid-snake.svg" width="100%">
 </picture>

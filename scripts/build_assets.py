@@ -107,7 +107,7 @@ def header(t):
         f'<text x="2" y="44" font-family="{MONO}" font-size="13" letter-spacing="2" font-weight="700" '
         f'fill="{t["accent"]}">FULL STACK DEVELOPER · MACEIÓ, BRAZIL</text>',
         f'<text x="0" y="106" font-family="{SANS}" font-size="54" font-weight="700" '
-        f'fill="{t["title"]}">Marina Medeiros</text>',
+        f'fill="{t["title"]}">Marina Paffer</text>',
         f'<text x="2" y="146" font-family="{SANS}" font-size="19" fill="{t["body"]}">Software built end to end, '
         f'from the database to the app in people\'s hands,</text>',
         f'<text x="2" y="174" font-family="{SANS}" font-size="19" fill="{t["body"]}">for the Government of '
@@ -117,7 +117,7 @@ def header(t):
         wave(720, 120, 140, t, 0.3, 5, 3),
     ]
     return svg(w, h, "\n".join(body),
-               "Marina Medeiros, full stack developer in Maceió, Brazil. Software built end to end, from the "
+               "Marina Paffer, full stack developer in Maceió, Brazil. Software built end to end, from the "
                "database to the app in people's hands.")
 
 
